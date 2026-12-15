@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مخبز وحلويات - الطلب والتواصل</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>مخبز الياسمين والحلويات</h1>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="menu.html">القائمة</a>
+      <a href="contact.html">الطلب والتواصل</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>اطلب الآن أو تواصل معنا</h2>
+      <form id="order-form" class="order-form">
+        <label for="customer-name">الاسم الكامل</label>
+        <input id="customer-name" type="text" required placeholder="اكتب اسمك">
+
+        <label for="customer-email">البريد الإلكتروني</label>
+        <input id="customer-email" type="email" required placeholder="example@gmail.com">
+
+        <label for="order-details">تفاصيل الطلب</label>
+        <textarea id="order-details" rows="4" required placeholder="اكتب الأصناف والكمية المطلوبة"></textarea>
+
+        <button type="submit" class="btn-main">إرسال الطلب</button>
+        <p id="form-message" class="form-message"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>إعداد الطالبة: فاطمه حاتم أبو معيلق | الرقم الجامعي: 2320233447</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
